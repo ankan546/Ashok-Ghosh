@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghosh Cable Network and Broadband Services</title>
+  <title>Sins - 1999</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f4f7fb;
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(90deg, #0a3d62, #3c6382);
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header img {
+      height: 60px;
+      animation: logoSpin 0s linear infinite;
+    }
+
+    @keyframes logoSpin {
+      0% { transform: rotate(0deg);}
+      100% { transform: rotate(360deg);}
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #f1c40f;
+    }
+
+    /* Hero Section with cover.jpg blurred */
+    .hero {
+      background: url('cover.jpg') no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+      backdrop-filter: blur(5px);   /* soft blur effect */
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      animation: fadeInUp 2s ease;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    section {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+      color: #0a3d62;
+      position: relative;
+    }
+
+    section h2::after {
+      content: "";
+      width: 60px;
+      height: 4px;
+      background: #f1c40f;
+      display: block;
+      margin: 0.5rem auto;
+      border-radius: 2px;
+    }
+
+    .services, .areas, .contact-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+    }
+
+    .owner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    .owner img {
+      max-width: 300px;
+      border-radius: 50%;
+      border: 5px solid #f1c40f;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0);}
+      50% { transform: translateY(-15px);}
+    }
+
+    .office-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    .office-gallery img {
+      width: 45%;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .office-gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #0a3d62;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    footer a {
+      color: #f1c40f;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {font-size: 2rem;}
+      .hero p {font-size: 1rem;}
+      .office-gallery img {width: 100%;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="gclogo.jpg" alt="Logo">
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#areas">Service Area</a>
+      <a href="#owner">Owner</a>
+      <a href="#office">Our Office</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>GHOSH CABLE NETWORK AND BROADBAND SERVICES</h1>
+      <p>Connecting You to the World with Speed and Reliability</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">High-Speed Broadband Internet(Gov,Private) </div>
+       <div class="card">IPTV and OTT services</div>
+      <div class="card">Digital Cable TV Services</div>
+       <div class="card">DishTV distributer</div>
+      <div class="card">24/7 Customer Support</div>
+      <div class="card">Custom Packs for Home & Business</div>
+    </div>
+  </section>
+
+  <section id="areas">
+    <h2>Service Areas</h2>
+    <div class="areas">
+      <div class="card">Pingla</div>
+      <div class="card">Jamna</div>
+      <div class="card">Salmara</div>
+       <div class="card">Dangra</div>
+        <div class="card">Bulakichok</div>
+        <div class="card">Ghoramara</div>   
+         <div class="card">Tungur</div>
+      <div class="card">Surrounding Local Areas</div>
+    </div>
+  </section>
+
+  <section id="owner">
+    <h2>Meet the Owner</h2>
+    <div class="owner">
+      <img src="ashok.jpg" alt="Owner - Ashok Ghosh">
+      <div>
+        <h3>ASHOK GHOSH</h3>
+        <p>Founder & Owner of Ghosh Cable Network and Broadband Services. A Leading Operator at jamna. </p>
+       <p>With years of dedication and customer trust, we ensure seamless connectivity and top-class service.</p>
+       <p>For more details visit our office or contact us .</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="office">
+    <h2>Our Office</h2>
+    <div class="office-gallery">
+      <img src="office1.jpg" alt="Office 1">
+      <img src="office2.jpg" alt="Office 2">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-options">
+      <div class="card">
+        <h3>Contact Owner</h3>
+        <p><strong>Ashok Ghosh</strong><br>Email:ghoshcable38@gmail.com<br>Phone: +91 9732907529</p>
+      </div>
+      <div class="card">
+        <h3>Contact Staff</h3>
+        <p>Bablu<br>Phone: +91 8372090098</p>
+         <p>Sanu<br>Phone: +91 7477627646</p>
+        <p>Swapan<br>Phone: +91 8926596959</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 GHOSH CABLE NETWORK AND BROADBAND SERVICES. All Rights Reserved.</p>
+    <p>
+      <a href="https://www.facebook.com/profile.php?id=61561429113207" target="_blank">Facebook</a> | 
+      <a href="https://www.instagram.com/ghoshcablenetwork/" target="_blank">Instagram</a>
+    </p>
+  </footer>
+</body>
+</html>
+
